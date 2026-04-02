@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shehun Computer Online Printing Press</title>
+
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+              url('https://images.unsplash.com/photo-1581091870627-3c8f5fef9b6b');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* 🔥 MAIN TITLE DESIGN */
+.main-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+.main-title::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  background: gold;
+  margin: 10px auto 20px;
+  border-radius: 2px;
+}
+
+.tagline {
+  text-align: center;
+  color: gold;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  background: rgba(255,215,0,0.2);
+  transform: translateY(-5px);
+}
+
+svg {
+  color: gold;
+  width: 30px;
+  height: 30px;
+}
+
+.contact a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: orange;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .main-title {
+    font-size: 2.3rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔥 TITLE -->
+<h1 class="main-title">Shehun Computer Online Printing Press</h1>
+<p class="tagline">NIN, BVN, ATM Cards & ID Printing Services</p>
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div>
+
+    <ul>
+      <li><svg data-lucide="file-text"></svg> BVN & NIN Slip Printing</li>
+      <li><svg data-lucide="badge"></svg> NIN Plastic ID Card</li>
+      <li><svg data-lucide="credit-card"></svg> OPay & Moniepoint ATM Cards</li>
+      <li><svg data-lucide="users"></svg> Personal & Business ID Cards</li>
+    </ul>
+
+    <div class="contact">
+      <p>📞 <a href="tel:+2349047922587">+234 904 792 2587</a></p>
+      <p>📧 <a href="mailto:shariffhassan9414@gmail.com">shariffhassan9414@gmail.com</a></p>
+    </div>
+
+    <a href="https://wa.me/2349047922587" class="btn">Order Now</a>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="icon-grid">
+
+    <div class="card">
+      <svg data-lucide="file-text"></svg>
+      <p>BVN & NIN Slip</p>
+    </div>
+
+    <div class="card">
+      <svg data-lucide="credit-card"></svg>
+      <p>ATM Cards</p>
+    </div>
+
+    <div class="card">
+      <svg data-lucide="badge"></svg>
+      <p>NIN Plastic ID</p>
+    </div>
+
+    <div class="card">
+      <svg data-lucide="users"></svg>
+      <p>Business & Personal IDs</p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/2349047922587" class="whatsapp">
+  <svg data-lucide="message-circle"></svg>
+</a>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
